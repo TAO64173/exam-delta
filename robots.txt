@@ -1,0 +1,5 @@
+User-agent: *
+Allow: /
+
+# Replace with the real deployed domain after deployment.
+Sitemap: https://exam-delta.example.com/sitemap.xml

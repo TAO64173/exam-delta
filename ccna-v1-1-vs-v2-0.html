@@ -1,0 +1,104 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>CCNA v1.1 vs v2.0: Which Exam Should You Take Before the Feb 2027 Cutover? | Exam Delta</title>
+<meta name="description" content="CCNA 200-301 v1.1 ends February 2, 2027 and v2.0 starts February 3, 2027 — a hard cutover with no version choice. Domain changes, new AI objectives, and how to decide which to sit.">
+<link rel="stylesheet" href="styles.css">
+</head>
+<body>
+<header class="site-header">
+  <div class="wrap">
+    <a class="brand" href="index.html">Exam <span>Delta</span></a>
+    <nav class="site-nav">
+      <a href="security-plus-sy0-801.html">Security+</a>
+      <a href="cysa-plus-cs0-004.html">CySA+</a>
+      <a href="ccna-v2.html">CCNA</a>
+      <a href="acca-2027.html">ACCA 2027</a>
+    </nav>
+  </div>
+</header>
+<main>
+  <h1>CCNA v1.1 vs v2.0: Which Exam Should You Take?</h1>
+  <p class="disclosure">Disclosure: I wrote and sell a paid study guide for the new CCNA v2.0 exam (the <a href="ccna-v2.html">v2.0 Delta Guide</a>). Everything in the comparison below is free, and it is drawn from Cisco's published CCNA v2.0 and v1.1 exam topics on the Cisco Learning Network. This page is an unofficial study aid, not affiliated with or endorsed by Cisco.</p>
+
+  <p>Cisco is refreshing the CCNA. The exam code stays 200-301 and the sitting stays 120 minutes, but the blueprint underneath changes completely: the six v1.1 domains are redrawn into five v2.0 domains, the topic list shrinks from 45 numbered topics to 29, and the verbs change. Where v1.1 asked you to describe and recognize, v2.0 asks you to troubleshoot, diagnose, interpret, and use. Two objectives are entirely new, and both are about AI.</p>
+  <p>One honesty note before anything else: Cisco does not publish the question count or the passing score for this exam. Any source that states either as fact is guessing. This page will not give you a number for either, because there is no official number to give.</p>
+
+  <h2>The cutover decides your version for you</h2>
+  <p>There is no version choice at the booking page. Your test date decides:</p>
+  <ul>
+    <li>Testing on or before <strong>February 2, 2027</strong>? You get v1.1. Keep studying the v1.1 topics and do not let v2.0 material distract you.</li>
+    <li>Testing on or after <strong>February 3, 2027</strong>? You get v2.0, even if you booked earlier — retakes included.</li>
+    <li>Nearly finished with v1.1 prep, and you can book a January 2027 seat? Finishing on v1.1 avoids re-basing your notes. Book early enough in January that a bad day does not strand you without a v1.1 retake.</li>
+    <li>Starting now, or your date might slip past the cutover? Study v2.0 from the start. The overlap is large, and the new material (Domain 5, OSPFv3, VRRP, RA guard, DNS records) is exactly what a v1.1 book will not teach you. Most books and courses on sale today still teach v1.1, so check the version before you buy anything.</li>
+  </ul>
+
+  <h2>What changed: the domain weights</h2>
+  <p>v2.0 does not just move weight between the old domains. It dissolves two of them. The old IP Services domain and Security Fundamentals domain disappear as separate domains; their surviving topics are redistributed into a merged Network Services and Security domain and into Domains 1 and 5. Automation and Programmability is likewise dissolved and reborn, with SNMP and syslog added, as the new AI and operations domain.</p>
+  <table>
+    <tr><th>Domain</th><th>v1.1 weight</th><th>v2.0 weight</th><th>What happened</th></tr>
+    <tr><td>1.0 Network Fundamentals, now Network Infrastructure and Connectivity</td><td>20%</td><td><strong>25%</strong></td><td>+5, absorbs DHCP</td></tr>
+    <tr><td>2.0 Network Access, now Switching and Network Access</td><td>20%</td><td><strong>25%</strong></td><td>+5, wireless trimmed</td></tr>
+    <tr><td>3.0 IP Connectivity, now IP Routing</td><td>25%</td><td><strong>20%</strong></td><td>−5, adds OSPFv3 and VRRP</td></tr>
+    <tr><td>4.0 IP Services (10%) plus 5.0 Security Fundamentals (15%), now Network Services and Security</td><td>25% combined</td><td><strong>20%</strong></td><td>Two domains merged</td></tr>
+    <tr><td>6.0 Automation and Programmability, now AI, and Network Operations and Management</td><td>10%</td><td><strong>10%</strong></td><td>Rebuilt around AI and operations</td></tr>
+  </table>
+  <p>Half the exam now sits in the two infrastructure domains (25% + 25%). The single biggest theme is the verb shift: six v2.0 topics begin with "Troubleshoot," and several more hand you output to interpret. v1.1 rewarded recognition; v2.0 rewards diagnosis. If your study method is flashcards alone, rebalance toward labs and output-reading now.</p>
+
+  <h2>The new Domain 5: AI, and network operations and management</h2>
+  <p>Domain 5 is only 10% of the exam, but it is where the new content is most concentrated, and it is the domain a v1.1 book covers worst. Cisco's v2.0 exam description adds a sentence worth taking seriously: candidates may be required to evaluate output and recommendations from agentic AI and digital network assistants to support network operations and troubleshooting. In other words, the exam can hand you an AI's answer and ask whether it is right. Four of its six topics:</p>
+
+  <h3>5.1 Agentic AI in network operations (new)</h3>
+  <p>v1.1 asked you to explain generative and predictive AI in network operations: AI as a thing that produces output. v2.0 replaces that framing with agentic AI: a system that can pursue a goal through multiple steps, gathering information, reasoning about it, and taking actions through tools. Predictive AI forecasts; generative AI creates content; agentic AI acts. If a scenario describes AI that plans, uses tools, and executes a multi-step workflow, that is agentic AI, and the correct answer usually involves supervision, permissions, or verification against device evidence.</p>
+
+  <h3>5.2 Selecting a prompt for a generative AI system (brand new)</h3>
+  <p>This objective has no v1.1 ancestor at all. Expect items that show several candidate prompts for an operations task and ask which one to send. Cisco names four prompt components: data classification (how sensitive is the information in the prompt), persona (what role the system should adopt), instructions (the task, stated precisely, with constraints), and output format (the shape of the answer). When two options both look reasonable, the tie-breaker is almost always data classification: the prompt that leaks the least sensitive data wins.</p>
+
+  <h3>5.5 Ansible: from recognize to use</h3>
+  <p>v1.1 asked you to recognize that Puppet, Chef, and Ansible exist. v2.0 names Ansible and asks you to use configuration management mechanisms such as Ansible to execute commands. Puppet and Chef are no longer named in the blueprint. Ansible runs on a Linux control node, managed devices need no agent, and for network devices it connects over SSH using the network_cli connection plugin. The property that makes automation safe to re-run is idempotency: a well-written task can run twice, and the second run changes nothing.</p>
+
+  <h3>5.6 Syslog: from describe to interpret</h3>
+  <p>v1.1 asked you to describe syslog's facilities and levels. v2.0 asks you to interpret message content. The anatomy of an IOS syslog message is %FACILITY-SEVERITY-MNEMONIC, followed by the message text. Severity runs 0 to 7, and lower is more severe: 0 Emergency, 1 Alert, 2 Critical, 3 Error, 4 Warning, 5 Notification, 6 Informational, 7 Debugging. The exam trap is direction: a bigger number does not mean a bigger problem.</p>
+
+  <h2>Try it: 3 sample questions</h2>
+  <p class="question"><strong>Q1.</strong> A network operations platform monitors interface telemetry. When it detects a degrading optic, it gathers counters from the device, correlates them with recent changes, opens a ticket with the evidence attached, and drafts a remediation plan for an engineer to approve. Which term best describes this system?</p>
+  <p class="options">A. Predictive AI · B. Generative AI · C. Agentic AI · D. Machine learning</p>
+  <details><summary>Show answer</summary>
+    <p><strong>Answer: C, agentic AI.</strong> The system gathers data, correlates evidence, opens a ticket, and prepares action — a multi-step, tool-using workflow aimed at a goal. (Topic 5.1)</p>
+  </details>
+
+  <p class="question"><strong>Q2.</strong> A device logs %SEC-6-IPACCESSLOGP and %LINK-3-UPDOWN within one minute. Which message indicates the MORE severe condition?</p>
+  <p class="options">A. The %SEC-6 message, because 6 is the larger number · B. They are equally severe · C. The %LINK-3 message, because lower severity numbers indicate more severe conditions · D. Severity cannot be compared across facilities</p>
+  <details><summary>Show answer</summary>
+    <p><strong>Answer: C.</strong> Severity runs 0 (Emergency) to 7 (Debugging): lower number means more severe. (Topic 5.6)</p>
+  </details>
+
+  <p class="question"><strong>Q3.</strong> A server's NIC is hard-coded to 100 Mbps, full-duplex. The switch port is left at auto-negotiation and settles on 100 Mbps, half-duplex. Transfers are extremely slow and the switch port shows a rising late-collision counter. What is the root cause?</p>
+  <p class="options">A. Duplex mismatch · B. Cable exceeds maximum length · C. Wrong VLAN · D. Spanning tree blocking the port</p>
+  <details><summary>Show answer</summary>
+    <p><strong>Answer: A, duplex mismatch.</strong> Auto-negotiation cannot detect the hard-coded duplex setting and falls back to half-duplex; the half-duplex side defers and collides. (Topic 1.1, troubleshooting)</p>
+  </details>
+
+  <div class="callout">
+    <h2>The full picture</h2>
+    <p>What you have just read is the delta in miniature: the cutover timeline, the weight table, four Domain 5 topics, and 3 practice questions. The complete <a href="ccna-v2.html">CCNA 200-301 v2.0 Delta Guide</a> ($12.99, one-time, 25-page PDF) contains the full crosswalk of all 29 v2.0 topics, the complete Domain 5 deep dive with the 7-step Ansible checklist, briefings on OSPFv3, VRRP, RA guard and more, 30 original practice questions, and a one-page cheat sheet.</p>
+    <p><a class="btn" href="https://www.creem.io/product/prod_5D1f5DERwKLsASu3fQOdZZ">Get the Delta Guide — $12.99</a></p>
+    <p>Full disclosure, as noted at the top: I am the author and seller of this guide. It is an unofficial study aid, not affiliated with or endorsed by Cisco, contains no real exam questions, and makes no pass guarantee. Check the comparison above against Cisco's official CCNA v2.0 exam topics, and only buy the guide if the full crosswalk and question bank are worth $12.99 to you.</p>
+  </div>
+</main>
+<footer class="site-footer">
+  <div class="wrap">
+    <nav>
+      <a href="index.html">Home</a>
+      <a href="ccna-v2.html">CCNA v2.0 Delta Guide</a>
+      <a href="sy0-801-vs-sy0-701.html">SY0-801 vs SY0-701</a>
+      <a href="cs0-003-vs-cs0-004.html">CS0-003 vs CS0-004</a>
+      <a href="acca-2027-transition.html">ACCA 2027 transition</a>
+    </nav>
+    <p>Exam Delta guides are unofficial study aids, not affiliated with or endorsed by CompTIA, Cisco, or ACCA. No real exam questions, no pass guarantee.</p>
+  </div>
+</footer>
+</body>
+</html>

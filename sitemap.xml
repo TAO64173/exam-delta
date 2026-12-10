@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!-- Replace https://exam-delta.example.com with the real deployed domain before submitting to search engines. -->
+<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
+  <url><loc>https://exam-delta.example.com/</loc></url>
+  <url><loc>https://exam-delta.example.com/security-plus-sy0-801.html</loc></url>
+  <url><loc>https://exam-delta.example.com/cysa-plus-cs0-004.html</loc></url>
+  <url><loc>https://exam-delta.example.com/ccna-v2.html</loc></url>
+  <url><loc>https://exam-delta.example.com/acca-2027.html</loc></url>
+  <url><loc>https://exam-delta.example.com/sy0-801-vs-sy0-701.html</loc></url>
+  <url><loc>https://exam-delta.example.com/cs0-003-vs-cs0-004.html</loc></url>
+  <url><loc>https://exam-delta.example.com/ccna-v1-1-vs-v2-0.html</loc></url>
+  <url><loc>https://exam-delta.example.com/acca-2027-transition.html</loc></url>
+</urlset>

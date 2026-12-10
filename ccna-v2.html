@@ -1,0 +1,85 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>CCNA 200-301 v2.0 Delta Guide — What Changed from v1.1 | Exam Delta</title>
+<meta name="description" content="Unofficial 25-page delta guide for Cisco CCNA 200-301 v2.0: full v1.1 to v2.0 topic crosswalk, new AI and network operations domain, Ansible checklist, 30 original practice questions. $12.99 one-time.">
+<link rel="stylesheet" href="styles.css">
+</head>
+<body>
+<header class="site-header">
+  <div class="wrap">
+    <a class="brand" href="index.html">Exam <span>Delta</span></a>
+    <nav class="site-nav">
+      <a href="security-plus-sy0-801.html">Security+</a>
+      <a href="cysa-plus-cs0-004.html">CySA+</a>
+      <a href="ccna-v2.html">CCNA</a>
+      <a href="acca-2027.html">ACCA 2027</a>
+    </nav>
+  </div>
+</header>
+<main>
+  <h1>Cisco CCNA 200-301 v2.0 Delta Guide</h1>
+  <p class="lede">The exam code stays 200-301. The blueprint underneath changes completely on February 3, 2027. This 25-page unofficial guide covers exactly the difference from v1.1.</p>
+
+  <p>There is no version choice at the booking page: testing on or before February 2, 2027 gets you v1.1; testing on or after February 3, 2027 gets you v2.0, even if you booked earlier. Six domains become five, the topic list shrinks from 45 numbered topics to 29, and the verbs shift from describe and recognize to troubleshoot, diagnose, interpret, and use. Two objectives are entirely new, and both are about AI. Most books and courses on sale today still teach v1.1.</p>
+  <p>Read the free comparison first: <a href="ccna-v1-1-vs-v2-0.html">CCNA v1.1 vs v2.0: which exam should you take?</a></p>
+
+  <h2>What is inside</h2>
+  <ul>
+    <li>The full topic-by-topic crosswalk: all 29 v2.0 topics mapped to their v1.1 origins, flagged as new, changed, or carried over, plus the list of v1.1 topics removed outright (TCP vs. UDP, topology architectures, the wireless controller block, NTP, REST APIs, JSON, and more), so you know what to stop studying as headline topics</li>
+    <li>The complete Domain 5 deep dive: all six topics, including the five network management approaches and SNMP, plus the full 7-step Ansible hands-on checklist (idempotency, check mode, Ansible Vault for credentials, and verification tasks)</li>
+    <li>A compact briefing on every other new or upgraded item: OSPFv3, VRRP next to HSRP, storm control and RA guard, the six DNS record types, SFTP/SCP replacing TFTP/FTP, packet capture output, and containers</li>
+    <li>30 original practice questions with full explanations, including 6 troubleshooting scenarios built around show-command output</li>
+    <li>A one-page cheat sheet: exam facts, weights, the verb upgrades, and the new-topic vocabulary</li>
+    <li>25 pages, PDF, instant download after payment</li>
+  </ul>
+  <p>One honesty note: Cisco does not publish the question count or the passing score for this exam, so the guide does not invent either.</p>
+
+  <h2>Try 3 sample questions</h2>
+
+  <p class="question"><strong>Q1.</strong> A network operations platform monitors interface telemetry. When it detects a degrading optic, it gathers counters from the device, correlates them with recent changes, opens a ticket with the evidence attached, and drafts a remediation plan for an engineer to approve. Which term best describes this system?</p>
+  <p class="options">A. Predictive AI, because it forecasts failures · B. Generative AI, because it produces text summaries · C. Agentic AI, because it pursues a goal through multi-step actions using tools · D. Machine learning, because it classifies alerts</p>
+  <details>
+    <summary>Show answer</summary>
+    <p><strong>Answer: C, agentic AI.</strong> The system does not merely predict or write text: it gathers data, correlates evidence, opens a ticket, and prepares action — a multi-step, tool-using workflow aimed at a goal. It still drafts the remediation for a human to approve; supervision is part of the pattern. (Topic 5.1)</p>
+  </details>
+
+  <p class="question"><strong>Q2.</strong> A device logs both of these messages within one minute. Which message indicates the MORE severe condition?<br>
+  Message 1: %SEC-6-IPACCESSLOGP: list 101 permitted tcp 10.1.1.5(12345) -&gt; 10.2.2.8(443), 1 packet<br>
+  Message 2: %LINK-3-UPDOWN: Interface GigabitEthernet0/1, changed state to down</p>
+  <p class="options">A. The %SEC-6 message, because 6 is the larger number · B. They are equally severe · C. The %LINK-3 message, because lower severity numbers indicate more severe conditions · D. Severity cannot be compared across facilities</p>
+  <details>
+    <summary>Show answer</summary>
+    <p><strong>Answer: C.</strong> Syslog severity runs 0 (Emergency) to 7 (Debugging): lower number means more severe. The %LINK-3 message (severity 3, Error) is far more significant than the %SEC-6 message (severity 6, Informational). (Topic 5.6)</p>
+  </details>
+
+  <p class="question"><strong>Q3.</strong> A server's NIC is hard-coded to 100 Mbps, full-duplex. The switch port is left at auto-negotiation and settles on 100 Mbps, half-duplex. Users report the link is up but transfers are extremely slow, and the switch port shows a rising late-collision counter. What is the root cause?</p>
+  <p class="options">A. Duplex mismatch between the switch port and the NIC · B. The cable exceeds the maximum length for copper Ethernet · C. The server is in the wrong VLAN · D. Spanning tree is blocking the port</p>
+  <details>
+    <summary>Show answer</summary>
+    <p><strong>Answer: A, duplex mismatch.</strong> When one side is hard-coded full-duplex, auto-negotiation on the other side cannot detect the duplex setting and falls back to half-duplex. The half-duplex side defers and collides, hence the late collisions, while the link stays up and passes traffic badly. (Topic 1.1, troubleshooting)</p>
+  </details>
+
+  <div class="callout">
+    <h2>Get the Delta Guide</h2>
+    <p class="price">$12.99 <small>one-time payment, 25-page PDF, instant download</small></p>
+    <p><a class="btn" href="https://www.creem.io/product/prod_5D1f5DERwKLsASu3fQOdZZ">Buy the CCNA v2.0 Delta Guide</a></p>
+    <p>This is an unofficial study aid, not affiliated with or endorsed by Cisco. It contains no real exam questions and makes no pass guarantee.</p>
+  </div>
+</main>
+<footer class="site-footer">
+  <div class="wrap">
+    <nav>
+      <a href="index.html">Home</a>
+      <a href="ccna-v1-1-vs-v2-0.html">CCNA v1.1 vs v2.0</a>
+      <a href="security-plus-sy0-801.html">Security+ SY0-801</a>
+      <a href="cysa-plus-cs0-004.html">CySA+ CS0-004</a>
+      <a href="acca-2027.html">ACCA 2027</a>
+    </nav>
+    <p>Exam Delta guides are unofficial study aids, not affiliated with or endorsed by CompTIA, Cisco, or ACCA. No real exam questions, no pass guarantee.</p>
+  </div>
+</footer>
+</body>
+</html>
