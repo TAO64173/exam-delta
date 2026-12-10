@@ -2,4 +2,4 @@ User-agent: *
 Allow: /
 
 # Replace with the real deployed domain after deployment.
-Sitemap: https://exam-delta.example.com/sitemap.xml
+Sitemap: https://exam-delta-azure.vercel.app/sitemap.xml
