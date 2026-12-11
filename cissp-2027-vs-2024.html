@@ -1,0 +1,116 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>CISSP 2027 vs 2024: What Changed and Should You Test Before April 15? | Exam Delta</title>
+<meta name="description" content="The CISSP exam switches to a new outline on April 15, 2027. Domain weight shifts, the renamed Domain 1, new AI, passkey and post-quantum topics, and how to decide whether to test before the change.">
+<link rel="stylesheet" href="styles.css">
+</head>
+<body>
+<header class="site-header">
+  <div class="wrap">
+    <a class="brand" href="index.html">Exam <span>Delta</span></a>
+    <nav class="site-nav">
+      <a href="security-plus-sy0-801.html">Security+</a>
+      <a href="cysa-plus-cs0-004.html">CySA+</a>
+      <a href="ccna-v2.html">CCNA</a>
+      <a href="acca-2027.html">ACCA 2027</a>
+      <a href="cissp-2027.html">CISSP 2027</a>
+    </nav>
+  </div>
+</header>
+<main>
+  <h1>CISSP 2027 vs 2024: What Actually Changed (and What Didn't)</h1>
+  <p class="disclosure">Disclosure: I wrote and sell a paid study guide for the new CISSP outline (the <a href="cissp-2027.html">CISSP 2027 Delta Guide</a>). Everything in the comparison below is free, and it is drawn from ISC2's published CISSP exam outlines for April 15, 2024 and April 15, 2027 — you can verify every line against the official outline documents yourself. This page is an unofficial study aid, not affiliated with or endorsed by ISC2.</p>
+
+  <p>On <strong>April 15, 2027</strong>, the CISSP exam switches to a new exam outline (ISC2 announcement, November 24, 2026). If you are mid-preparation with a 2024-outline book, the obvious question is: how much of what you have studied still counts, and what is genuinely new?</p>
+  <p>The short answer: most of your knowledge carries over — but the changes are not cosmetic. Domain weights shifted, Domain 1 got a new name, and a set of contemporary topics enters the outline explicitly for the first time: AI ethics and AI threats, passkeys, post-quantum cryptography, CNAPP, immutable backups, SSDF and shift-left.</p>
+
+  <h2>Which version should you take?</h2>
+  <p>ISC2's position is simple: candidates testing <strong>before</strong> April 15, 2027 should prepare with the current (2024) outline; candidates testing <strong>on or after</strong> that date should prepare with the updated (2027) outline. There is no overlap period where you can choose your outline — the date chooses for you.</p>
+  <ul>
+    <li>Already studied most of the 2024 material, and you would be ready to test by March 2027 anyway? Booking before April 15 lets your existing book carry you with zero patching.</li>
+    <li>Months away from ready, or your test date might slip past April 15, 2027? Do not compress your schedule to beat the date. The new outline is not harder in format — same CAT, same 100–150 items, same 700 out of 1000 pass mark. Study the delta and book when ready.</li>
+    <li>Rushing to beat a syllabus date is the most expensive reason to fail: a failed attempt costs a full retake fee and a waiting period.</li>
+  </ul>
+
+  <h2>What did NOT change</h2>
+  <ul>
+    <li><strong>Format:</strong> CAT (computerized adaptive testing), 100–150 items, 3 hours, passing grade 700 out of 1000.</li>
+    <li><strong>Structure:</strong> still eight domains, and no task was deleted outright.</li>
+    <li><strong>Foundation:</strong> ISC2 describes the update as preserving the foundation while refining task descriptions, modernizing terminology, and naming contemporary technologies explicitly.</li>
+  </ul>
+
+  <h2>What changed: the domain weights</h2>
+  <table>
+    <tr><th>Domain</th><th>2024</th><th>2027</th><th>Change</th></tr>
+    <tr><td>1. Security Governance and Risk Management (renamed from Security and Risk Management)</td><td>16%</td><td><strong>13.6%</strong></td><td>−2.4</td></tr>
+    <tr><td>2. Asset Security</td><td>10%</td><td><strong>12%</strong></td><td>+2.0</td></tr>
+    <tr><td>3. Security Architecture and Engineering</td><td>13%</td><td><strong>12.8%</strong></td><td>−0.2</td></tr>
+    <tr><td>4. Communication and Network Security</td><td>13%</td><td><strong>12.8%</strong></td><td>−0.2</td></tr>
+    <tr><td>5. Identity and Access Management (IAM)</td><td>13%</td><td><strong>13.6%</strong></td><td>+0.6</td></tr>
+    <tr><td>6. Security Assessment and Testing</td><td>12%</td><td><strong>11.2%</strong></td><td>−0.8</td></tr>
+    <tr><td>7. Security Operations</td><td>13%</td><td><strong>12.8%</strong></td><td>−0.2</td></tr>
+    <tr><td>8. Software Development Security</td><td>10%</td><td><strong>11.2%</strong></td><td>+1.2</td></tr>
+  </table>
+  <p>Read the shift: the 2027 exam is flatter. Domain 1 is still joint-largest, but no longer dominant. The old strategy of leaning on Domain 1 and skimping on Domains 2 and 8 is exactly backwards now — those two are where the new items come from. On a 100–150 item exam, a 2-point weight shift is roughly 2–3 items.</p>
+
+  <h2>The genuinely new topics</h2>
+
+  <h3>1. AI ethics and AI threats (Domains 1 and 3)</h3>
+  <p>AI appears in the 2027 outline in three explicit places. Domain 1 adds ethics in AI to the governance task; Domain 3 adds AI threats — model poisoning, adversarial evasion, deepfakes, model extraction — and AI in the security architecture task. Together this is the single most "new" theme of the update, and the most likely source of questions your book cannot answer. A 2024 book may mention AI in passing; the 2027 outline names the threats and expects you to tell them apart.</p>
+
+  <h3>2. Passkeys and passwordless authentication (Domain 5)</h3>
+  <p>Passwordless authentication is named explicitly in task 5.2, with FIDO, WebAuthn, passkeys, and biometrics as examples. In 2024, passwordless appeared only inside an AAA example. Now it is a named authentication approach, and passkeys are the phishing-resistant credential the exam will test.</p>
+
+  <h3>3. Post-quantum cryptography and crypto-agility (Domain 3)</h3>
+  <p>Post-quantum cryptography enters the outline, along with the "harvest now, decrypt later" risk pattern: adversaries record encrypted traffic today to decrypt it once quantum computers arrive. The correct prioritization is data with a long confidentiality shelf life. Crypto-agility — the ability to inventory and swap algorithms as standards evolve — is the named response.</p>
+
+  <h3>4. CNAPP and immutable backups (Domains 2 and 7)</h3>
+  <p>Domain 2 adds Cloud-Native Application Protection Platform (CNAPP) as a named data protection method alongside DRM, DLP, and CASB — one platform spanning cloud posture, workload, and application protection from build to runtime. Domain 7 names immutable backups explicitly, the property that counters ransomware operators who delete or encrypt backups before detonating. SOAR and XDR are also named in Domain 7.</p>
+
+  <h3>5. SSDF, shift-left, and memory-safe languages (Domain 8)</h3>
+  <p>Domain 8 adds NIST's Secure Software Development Framework (SSDF), the shift-left practice of moving threat modeling and testing into design and CI, SBOM requirements, and memory-safe programming languages as an ecosystem control. Software-defined security, meanwhile, moves out of Domain 8 and into Domain 4 — if your book treats it as a software topic, refile it mentally under networks.</p>
+
+  <h2>Try it: 3 sample questions (from the 2027 delta)</h2>
+  <p class="question"><strong>Q1.</strong> A cloud team uses separate tools for posture management, container image scanning, workload protection, and cloud entitlement analysis, and wants one platform spanning build to runtime. Which 2027-named technology fits?</p>
+  <p class="options">A. Data Loss Prevention (DLP) · B. Cloud Access Security Broker (CASB) · C. Cloud-Native Application Protection Platform (CNAPP) · D. Digital Rights Management (DRM)</p>
+  <details><summary>Show answer</summary>
+    <p><strong>Answer: C — CNAPP.</strong> CNAPP unifies cloud posture, workload, and application protection across build to runtime. DLP, CASB, and DRM solve data-channel problems, not cloud application protection consolidation.</p>
+  </details>
+
+  <p class="question"><strong>Q2.</strong> An intelligence agency worries adversaries are recording its encrypted traffic today to decrypt in the future. Which concept best describes this risk and the correct prioritization?</p>
+  <p class="options">A. Harvest now, decrypt later; prioritize long-shelf-life data for post-quantum migration · B. Side-channel attack; prioritize physical shielding · C. Frequency analysis; prioritize longer symmetric keys only · D. Fault injection; prioritize hardware replacement</p>
+  <details><summary>Show answer</summary>
+    <p><strong>Answer: A — Harvest now, decrypt later.</strong> Harvest now, decrypt later is the named post-quantum risk pattern; data with long confidentiality shelf life migrates first.</p>
+  </details>
+
+  <p class="question"><strong>Q3.</strong> Which authentication approach, named explicitly in the 2027 outline, uses FIDO/WebAuthn credentials bound to a device and resistant to phishing?</p>
+  <p class="options">A. Passwordless authentication with passkeys · B. SMS one-time codes · C. Knowledge-based questions · D. Password vaulting</p>
+  <details><summary>Show answer</summary>
+    <p><strong>Answer: A — Passwordless authentication with passkeys.</strong> Passkeys via FIDO/WebAuthn are the phishing-resistant passwordless credentials named in outline task 5.2. SMS codes are phishable and not passwordless.</p>
+  </details>
+
+  <div class="callout">
+    <h2>The full picture</h2>
+    <p>What you have just read is the delta in miniature: the weight table, five of the new topic areas, and 3 practice questions. The complete <a href="cissp-2027.html">CISSP 2027 Delta Guide</a> ($12.99, one-time, 22-page PDF) contains the domain-by-domain crosswalk for all eight domains, deep dives on Domains 2 and 8, 30 original practice questions with explanations, a 14-day patch plan, and a one-page cheat sheet.</p>
+    <p><a class="btn" href="https://www.creem.io/product/prod_lxyAazDeh5Y8XOrocvLQs">Get the Delta Guide — $12.99</a></p>
+    <p>Full disclosure, as noted at the top: I am the author and seller of this guide. It is an unofficial study aid, not affiliated with or endorsed by ISC2, contains no real exam questions, and makes no pass guarantee. Check the comparison above against ISC2's official CISSP exam outlines, and only buy the guide if the full crosswalk and question bank are worth $12.99 to you.</p>
+  </div>
+</main>
+<footer class="site-footer">
+  <div class="wrap">
+    <nav>
+      <a href="index.html">Home</a>
+      <a href="cissp-2027.html">CISSP 2027 Delta Guide</a>
+      <a href="sy0-801-vs-sy0-701.html">SY0-801 vs SY0-701</a>
+      <a href="cs0-003-vs-cs0-004.html">CS0-003 vs CS0-004</a>
+      <a href="ccna-v1-1-vs-v2-0.html">CCNA v1.1 vs v2.0</a>
+      <a href="acca-2027-transition.html">ACCA 2027 transition</a>
+    </nav>
+    <p>Exam Delta guides are unofficial study aids, not affiliated with or endorsed by ISC2, CompTIA, Cisco, or ACCA. No real exam questions, no pass guarantee.</p>
+  </div>
+</footer>
+</body>
+</html>
