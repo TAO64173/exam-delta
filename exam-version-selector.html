@@ -1,0 +1,171 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Which Exam Version Should I Book? Free Version Selector | Exam Delta</title>
+<meta name="description" content="Pick your certification and planned test date to see which exam version you will sit, retirement dates, and whether your current book still works.">
+<link rel="stylesheet" href="styles.css">
+<style>
+.selector{border:1.5px solid var(--navy);border-radius:10px;padding:20px 22px;background:var(--soft);margin:24px 0}
+.selector label{display:block;font-weight:600;color:var(--navy);margin:14px 0 6px}
+.selector select,.selector input{width:100%;max-width:420px;padding:10px 12px;font-size:16px;border:1px solid var(--border);border-radius:8px;background:#fff;color:var(--text)}
+#result{margin-top:20px}
+#result:empty{display:none}
+.result-card{border:1.5px solid var(--accent);border-radius:10px;padding:18px 20px;background:#fff}
+.result-card h2{margin-top:0}
+</style>
+</head>
+<body>
+<header class="site-header">
+  <div class="wrap">
+    <a class="brand" href="index.html">Exam <span>Delta</span></a>
+    <nav class="site-nav">
+      <a href="security-plus-sy0-801.html">Security+</a>
+      <a href="cysa-plus-cs0-004.html">CySA+</a>
+      <a href="ccna-v2.html">CCNA</a>
+      <a href="acca-2027.html">ACCA 2027</a>
+      <a href="cissp-2027.html">CISSP 2027</a>
+    </nav>
+  </div>
+</header>
+<main>
+  <h1>Which Exam Version Will You Sit?</h1>
+  <p class="disclosure">Disclosure: Exam Delta sells paid delta guides for the exams below ($12.99 each). This selector is free, runs entirely in your browser, and collects no personal information. It is an unofficial study aid, not affiliated with or endorsed by CompTIA, Cisco, ISC2, or ACCA, and makes no pass guarantee.</p>
+  <p>Version cutovers are decided by dates, not preference. Pick your certification and planned test date to see which version you will sit, the key dates around it, and what that means for the book you already own. Dates checked against official exam-body pages on December 17, 2026 — always confirm on the official page before booking, as dates can change.</p>
+
+  <div class="selector">
+    <label for="cert">Certification</label>
+    <select id="cert">
+      <option value="cysa">CySA+ (CompTIA)</option>
+      <option value="ccna">CCNA 200-301 (Cisco)</option>
+      <option value="cissp">CISSP (ISC2)</option>
+      <option value="security">Security+ (CompTIA)</option>
+      <option value="acca">ACCA Qualification</option>
+    </select>
+    <div id="lang-row">
+      <label for="lang">Exam language (CySA+)</label>
+      <select id="lang">
+        <option value="en">English</option>
+        <option value="ja">Japanese</option>
+        <option value="pt">Portuguese</option>
+        <option value="es">Spanish</option>
+      </select>
+    </div>
+    <label for="date">Planned test date</label>
+    <input type="date" id="date">
+    <div class="btn-row"><button class="btn" id="go" type="button">Show my version</button></div>
+    <div id="result" aria-live="polite"></div>
+  </div>
+
+  <h2>All five delta guides</h2>
+  <ul>
+    <li><a href="security-plus-sy0-801.html">Security+ SY0-801 Delta Guide</a> — SY0-801 since November 17, 2026; English SY0-701 retires June 11, 2027.</li>
+    <li><a href="cysa-plus-cs0-004.html">CySA+ CS0-004 Delta Guide</a> — CS0-004 since June 23, 2026; English CS0-003 retires December 22, 2026.</li>
+    <li><a href="ccna-v2.html">CCNA 200-301 v2.0 Delta Guide</a> — v1.1 through February 2, 2027; v2.0 from February 3, 2027.</li>
+    <li><a href="cissp-2027.html">CISSP 2027 Delta Guide</a> — 2027 outline effective April 15, 2027.</li>
+    <li><a href="acca-2027.html">ACCA 2027 Transition Guide</a> — current session exams end June 2027; redesigned exams from September 2027.</li>
+  </ul>
+  <p>Wondering whether a version change means buying a whole new book? Read <a href="do-you-need-a-new-book-exam-version-change.html">Exam version changed — do you need a new book?</a> for the patch-the-delta method.</p>
+</main>
+<footer class="site-footer">
+  <div class="wrap">
+    <nav>
+      <a href="index.html">Home</a>
+      <a href="exam-version-selector.html">Exam Version Selector</a>
+      <a href="do-you-need-a-new-book-exam-version-change.html">Do you need a new book?</a>
+      <a href="security-plus-sy0-801.html">Security+ SY0-801</a>
+      <a href="cysa-plus-cs0-004.html">CySA+ CS0-004</a>
+      <a href="ccna-v2.html">CCNA v2.0</a>
+      <a href="acca-2027.html">ACCA 2027</a>
+      <a href="cissp-2027.html">CISSP 2027</a>
+    </nav>
+    <p>Exam Delta guides are unofficial study aids. They are not affiliated with or endorsed by CompTIA, Cisco, ISC2, or ACCA. They contain no real exam questions and make no pass guarantee. Always check the official exam objectives and dates from the exam body before you book.</p>
+  </div>
+</footer>
+<script>
+function selectVersion(cert, dateStr, lang) {
+  // dateStr: YYYY-MM-DD. All comparisons are string-safe ISO dates.
+  var d = dateStr;
+  if (cert === 'cysa') {
+    var retire = (lang === 'en') ? '2026-12-22' : '2027-03-23';
+    var langName = {en:'English', ja:'Japanese', pt:'Portuguese', es:'Spanish'}[lang] || 'English';
+    if (d <= retire) return {version:'CS0-003 (V3) or CS0-004 (V4) — both available',
+      dates:'CS0-004 launched June 23, 2026. ' + langName + ' CS0-003 retires ' + retire + ' (last day to sit it).',
+      materials:'If you have already studied most CS0-003 material and can test, including a possible retake, by the retirement date, finishing on V3 is reasonable. Otherwise study CS0-004: incident response gained 4 points of weight and Objective 1.6 on AI in security operations is new.',
+      cta:'cysa-plus-cs0-004.html', ctaText:'CySA+ CS0-004 Delta Guide'};
+    return {version:'CS0-004 (V4) only',
+      dates:'CS0-004 launched June 23, 2026. ' + langName + ' CS0-003 retired ' + retire + '.',
+      materials:'A CS0-003 book still teaches the fundamentals, but patch the delta: incident response weight, the deleted objective, and new Objective 1.6 on AI in security operations.',
+      cta:'cysa-plus-cs0-004.html', ctaText:'CySA+ CS0-004 Delta Guide'};
+  }
+  if (cert === 'ccna') {
+    if (d <= '2027-02-02') return {version:'CCNA 200-301 v1.1',
+      dates:'v1.1 last test date February 2, 2027. v2.0 starts February 3, 2027. There is no version choice at booking — your test date decides.',
+      materials:'Keep studying v1.1 topics. Book early enough that a bad day does not strand you without a v1.1 retake before the cutover.',
+      cta:'ccna-v2.html', ctaText:'CCNA v2.0 Delta Guide (if your date slips)'};
+    return {version:'CCNA 200-301 v2.0',
+      dates:'v1.1 ended February 2, 2027. v2.0 from February 3, 2027. The exam code stays 200-301.',
+      materials:'Core skills (subnetting, VLANs, OSPF) transfer, but six domains became five, topics shrank from 45 to 29, verbs shifted to troubleshoot and diagnose, and two new objectives cover AI in network operations. Patch a v1.1 book rather than re-reading it.',
+      cta:'ccna-v2.html', ctaText:'CCNA 200-301 v2.0 Delta Guide'};
+  }
+  if (cert === 'cissp') {
+    if (d <= '2027-04-14') return {version:'CISSP 2024 outline',
+      dates:'The 2024 outline runs through April 14, 2027. The 2027 outline takes effect April 15, 2027 (ISC2 announced November 24, 2026).',
+      materials:'Study the 2024 outline for this date. If your date might slip past April 15, note the 2027 re-weighting so a slip does not strand your plan.',
+      cta:'cissp-2027.html', ctaText:'CISSP 2027 Delta Guide (if your date slips)'};
+    return {version:'CISSP 2027 outline',
+      dates:'2027 outline effective April 15, 2027. Eight domains remain; Domain 1 is renamed Security Governance and Risk Management and its weight falls, while Asset Security and Software Development Security rise.',
+      materials:'A 2024 book remains a sound base. Patch the re-weighting and newly named topics instead of starting over.',
+      cta:'cissp-2027.html', ctaText:'CISSP 2027 Delta Guide'};
+  }
+  if (cert === 'security') {
+    if (d < '2026-11-17') return {version:'SY0-701 (V7)',
+      dates:'SY0-801 (V8) launches November 17, 2026. English SY0-701 retires June 11, 2027.',
+      materials:'Before the V8 launch, SY0-701 is the available exam. Confirm availability on CompTIA\'s official page.',
+      cta:'security-plus-sy0-801.html', ctaText:'Security+ SY0-801 Delta Guide'};
+    if (d <= '2027-06-11') return {version:'SY0-801 (V8) or SY0-701 (V7) — both available in English',
+      dates:'SY0-801 launched November 17, 2026. English SY0-701 retires June 11, 2027 (last day to sit it in English).',
+      materials:'Deep into SY0-701 material with a firm date before retirement? Finishing on V7 can make sense. Starting now or testing later? Study SY0-801 and patch an SY0-701 book for the weight shifts and new AI-threats objective.',
+      cta:'security-plus-sy0-801.html', ctaText:'Security+ SY0-801 Delta Guide'};
+    return {version:'SY0-801 (V8) only in English',
+      dates:'SY0-801 launched November 17, 2026. English SY0-701 retired June 11, 2027.',
+      materials:'An SY0-701 book covers the fundamentals; patch the domain weight shifts and the new AI content rather than re-reading everything.',
+      cta:'security-plus-sy0-801.html', ctaText:'Security+ SY0-801 Delta Guide'};
+  }
+  if (cert === 'acca') {
+    if (d <= '2027-06-30') return {version:'Current ACCA Qualification exams',
+      dates:'The June 2027 session (June 7–14, 2027) is the last session under the current qualification. Redesigned session exams start September 2027.',
+      materials:'Sit current exams while they run if you are ready — passes carry forward as transition credit. Check ACCA\'s transition guidance for your exact subjects.',
+      cta:'acca-2027.html', ctaText:'ACCA 2027 Transition Guide'};
+    if (d < '2027-09-01') return {version:'Transition window — no regular session exams',
+      dates:'Current session exams ended with June 2027. Redesigned Expertise and Strategic Professional exams start September 2027; some on-demand exams transition during July 2027.',
+      materials:'Use this window to plan subject mapping and credits under the redesigned qualification, and confirm exact availability and entry dates with ACCA — official dates govern.',
+      cta:'acca-2027.html', ctaText:'ACCA 2027 Transition Guide'};
+    return {version:'Redesigned ACCA Qualification exams',
+      dates:'Redesigned session exams from September 2027. Current-qualification session exams ended June 2027.',
+      materials:'Passed exams carry forward as transition credit. Map your remaining subjects to the new levels and codes before buying materials.',
+      cta:'acca-2027.html', ctaText:'ACCA 2027 Transition Guide'};
+  }
+  return null;
+}
+function render() {
+  var cert = document.getElementById('cert').value;
+  var lang = document.getElementById('lang').value;
+  var date = document.getElementById('date').value;
+  var box = document.getElementById('result');
+  if (!date) { box.innerHTML = '<p>Pick a planned test date first.</p>'; return; }
+  var r = selectVersion(cert, date, lang);
+  box.innerHTML = '<div class="result-card"><h2>You will sit: ' + r.version + '</h2>' +
+    '<p><strong>Key dates:</strong> ' + r.dates + '</p>' +
+    '<p><strong>Your materials:</strong> ' + r.materials + '</p>' +
+    '<p>Always confirm dates and availability on the exam body\'s official page before booking.</p>' +
+    '<p><a class="btn" href="' + r.cta + '">' + r.ctaText + ' — $12.99</a></p></div>';
+}
+document.getElementById('cert').addEventListener('change', function() {
+  document.getElementById('lang-row').style.display = this.value === 'cysa' ? '' : 'none';
+});
+document.getElementById('go').addEventListener('click', render);
+</script>
+</body>
+</html>
