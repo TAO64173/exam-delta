@@ -15,6 +15,22 @@
 .result-card{border:1.5px solid var(--accent);border-radius:10px;padding:18px 20px;background:#fff}
 .result-card h2{margin-top:0}
 </style>
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "WebApplication",
+  "name": "Exam Version Selector",
+  "description": "Pick your certification and planned test date to see which exam version you will sit, retirement dates, and whether your current book still works.",
+  "applicationCategory": "EducationalApplication",
+  "operatingSystem": "Web",
+  "url": "https://exam-delta-azure.vercel.app/exam-version-selector.html",
+  "offers": {
+    "@type": "Offer",
+    "price": "0",
+    "priceCurrency": "USD"
+  }
+}
+</script>
 </head>
 <body>
 <header class="site-header">
@@ -57,6 +73,20 @@
     <div class="btn-row"><button class="btn" id="go" type="button">Show my version</button></div>
     <div id="result" aria-live="polite"></div>
   </div>
+
+
+  <h2>Exam version dates at a glance</h2>
+  <table>
+    <thead><tr><th>Certification</th><th>New version</th><th>Key dates</th></tr></thead>
+    <tbody>
+      <tr><td>Security+ (CompTIA)</td><td>SY0-801 (V8)</td><td>SY0-801 since November 17, 2026; English SY0-701 retires June 11, 2027.</td></tr>
+      <tr><td>CySA+ (CompTIA)</td><td>CS0-004 (V4)</td><td>CS0-004 since June 23, 2026; English CS0-003 retires December 22, 2026; Japanese, Portuguese and Spanish CS0-003 retire March 23, 2027.</td></tr>
+      <tr><td>CCNA 200-301 (Cisco)</td><td>v2.0</td><td>v1.1 through February 2, 2027; v2.0 from February 3, 2027. No version choice at booking — the test date decides.</td></tr>
+      <tr><td>CISSP (ISC2)</td><td>2027 outline</td><td>2027 outline effective April 15, 2027; the 2024 outline runs through April 14, 2027.</td></tr>
+      <tr><td>ACCA Qualification</td><td>Redesigned qualification</td><td>Current session exams end with the June 2027 session (June 7–14, 2027); redesigned Expertise and Strategic Professional exams from September 2027; new Knowledge exams open on demand from July 2027.</td></tr>
+    </tbody>
+  </table>
+  <p>Dates checked against official exam-body pages on December 17, 2026 — always confirm on the official page before booking.</p>
 
   <h2>All five delta guides</h2>
   <ul>
