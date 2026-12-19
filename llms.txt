@@ -1,0 +1,21 @@
+# Exam Delta
+
+> Unofficial "what changed" delta guides ($12.99 each) for certification exams that recently revised, written for people who own study materials for the previous version. Not affiliated with CompTIA, Cisco, ACCA, or ISC2; no pass guarantee.
+
+## Delta guides
+
+- [Security+ SY0-801 delta guide](https://exam-delta-azure.vercel.app/security-plus-sy0-801.html): Changes from SY0-701 to SY0-801 (V8).
+- [CySA+ CS0-004 delta guide](https://exam-delta-azure.vercel.app/cysa-plus-cs0-004.html): Changes from CS0-003 to CS0-004.
+- [CCNA 200-301 v2.0 delta guide](https://exam-delta-azure.vercel.app/ccna-v2.html): Changes from v1.1 to v2.0 (exam code stays 200-301).
+- [ACCA 2027 transition guide](https://exam-delta-azure.vercel.app/acca-2027.html): The redesigned ACCA qualification from September 2027.
+- [CISSP 2027 delta guide](https://exam-delta-azure.vercel.app/cissp-2027.html): Narrow delta for 2024-book owners testing after the new outline takes effect 2027-04-15.
+
+## Comparisons and tools
+
+- [CISSP 2027 vs 2024](https://exam-delta-azure.vercel.app/cissp-2027-vs-2024.html): What actually changed in the CISSP outline.
+- [SY0-801 vs SY0-701](https://exam-delta-azure.vercel.app/sy0-801-vs-sy0-701.html): Security+ version comparison and retirement dates.
+- [CS0-003 vs CS0-004](https://exam-delta-azure.vercel.app/cs0-003-vs-cs0-004.html): CySA+ version comparison.
+- [CCNA v1.1 vs v2.0](https://exam-delta-azure.vercel.app/ccna-v1-1-vs-v2-0.html): CCNA version comparison.
+- [ACCA 2027 transition](https://exam-delta-azure.vercel.app/acca-2027-transition.html): ACCA transition timeline.
+- [Exam version selector](https://exam-delta-azure.vercel.app/exam-version-selector.html): Tool to check which exam version applies to your test date.
+- [Do you need a new book?](https://exam-delta-azure.vercel.app/do-you-need-a-new-book-exam-version-change.html): Decision guide for version changes.
