@@ -2,6 +2,10 @@
 
 > Unofficial "what changed" delta guides ($12.99 each) for certification exams that recently revised, written for people who own study materials for the previous version. Not affiliated with CompTIA, Cisco, ACCA, or ISC2; no pass guarantee.
 
+## Core pages
+
+- [Exam Delta home](https://exam-delta-azure.vercel.app/): Hub for all five delta guides and version comparisons.
+
 ## Delta guides
 
 - [Security+ SY0-801 delta guide](https://exam-delta-azure.vercel.app/security-plus-sy0-801.html): Changes from SY0-701 to SY0-801 (V8).
@@ -19,5 +23,4 @@
 - [ACCA 2027 transition](https://exam-delta-azure.vercel.app/acca-2027-transition.html): ACCA transition timeline.
 - [Exam version selector](https://exam-delta-azure.vercel.app/exam-version-selector.html): Tool to check which exam version applies to your test date.
 - [Do you need a new book?](https://exam-delta-azure.vercel.app/do-you-need-a-new-book-exam-version-change.html): Decision guide for version changes.
-
-- [CompTIA voucher expiry when an exam version retires](https://exam-delta-azure.vercel.app/comptia-voucher-expiry-exam-version-retires.html): Version retirement vs certification retirement, and the code-specific/retake voucher exceptions.
+- [CompTIA voucher expiry when an exam version retires](https://exam-delta-azure.vercel.app/comptia-voucher-expiry-exam-version-retires.html): Which date wins — voucher expiry or version retirement.
