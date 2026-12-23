@@ -19,3 +19,5 @@
 - [ACCA 2027 transition](https://exam-delta-azure.vercel.app/acca-2027-transition.html): ACCA transition timeline.
 - [Exam version selector](https://exam-delta-azure.vercel.app/exam-version-selector.html): Tool to check which exam version applies to your test date.
 - [Do you need a new book?](https://exam-delta-azure.vercel.app/do-you-need-a-new-book-exam-version-change.html): Decision guide for version changes.
+
+- [CompTIA voucher expiry when an exam version retires](https://exam-delta-azure.vercel.app/comptia-voucher-expiry-exam-version-retires.html): Version retirement vs certification retirement, and the code-specific/retake voucher exceptions.
