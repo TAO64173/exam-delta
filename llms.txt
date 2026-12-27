@@ -24,3 +24,6 @@
 - [Exam version selector](https://exam-delta-azure.vercel.app/exam-version-selector.html): Tool to check which exam version applies to your test date.
 - [Do you need a new book?](https://exam-delta-azure.vercel.app/do-you-need-a-new-book-exam-version-change.html): Decision guide for version changes.
 - [CompTIA voucher expiry when an exam version retires](https://exam-delta-azure.vercel.app/comptia-voucher-expiry-exam-version-retires.html): Version retirement vs certification retirement, and the code-specific/retake voucher exceptions.
+
+- [30-day study plan before an exam version cutover](https://exam-delta-azure.vercel.app/30-day-study-plan-exam-version-cutover.html): Whether to beat a version cutover or pivot, and what to study in the final 30 days.
+- [Exam version challenge: 5 dates to know](https://exam-delta-azure.vercel.app/exam-challenge.html): The five dates that decide which exam version applies to you.
